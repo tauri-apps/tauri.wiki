@@ -30,6 +30,7 @@ It is primarily written from the perspective of enabling contributors to underst
 14. [Contributor Introduction]()
 15. [Detailed Flow]()
 16. [Continuous Integration]()
+### TODO:
 17. [Testing]()
 18. [Security]()
 19. [Ecosystem Notes]()
